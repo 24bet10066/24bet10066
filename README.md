@@ -1,10 +1,12 @@
-<div align="center">
+ <div align="center">
 
 # Aditya Gupta
 
-### Java Backend Engineering · Spring Boot · Practical Systems Thinking
+### Java Backend Engineering · Spring Boot · Systems Thinking
 
-**I start with the workflow, not the framework.** I like understanding the real problem, designing the backend around it, and thinking through what happens when things fail.
+**I start with the workflow, not the framework.**
+
+I believe good software begins with understanding a real problem. The technology comes later. My interest lies in designing dependable backend systems that solve practical problems, support business operations and remain reliable when things do not go as planned.
 
 [![Open to Backend Roles](https://img.shields.io/badge/Open%20to-Backend%20Opportunities-238636?style=for-the-badge)](https://www.linkedin.com/in/aditya-gupta-40b532339/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-gupta-40b532339/)
@@ -15,74 +17,171 @@
 
 ---
 
-## A little about how I think
+## About me
 
-I'm an engineering student at Chandigarh University focused on **Java, Spring Boot, backend development, and system design**. I'm interested in more than making an endpoint return `200 OK`: I want to understand the business rule behind it, the data it changes, and how the system behaves when the happy path ends.
+I'm an Information Technology engineering student at Chandigarh University, focused on **Java, Spring Boot, backend engineering and practical system design**.
 
-- 🧩 **Start with the real problem.** Understand the people, process, and constraints before choosing a solution.
-- 🛠️ **Prefer dependable over flashy.** Clear business rules, consistent data, useful tests, and visible failures matter.
-- ⚙️ **Automate with a reason.** Use algorithms or AI when they improve a real outcome, not just to add another technology to the stack.
-- 📈 **Keep learning by building.** Work on real workflows, test assumptions, and improve what the evidence says needs improving.
+My approach to software development comes from a simple observation: an application is rarely just a collection of endpoints, database tables and user interfaces.
+
+Behind every feature, there is usually a workflow, a business rule, a person making a decision, and a real-world consequence when something goes wrong.
+
+A booking, for example, is not just a database record. It affects technician availability, customer expectations, service commitments, spare-parts consumption, payments and business records.
+
+Understanding these connections is what makes backend engineering interesting to me.
+
+I want to build software that does more than function technically. It should solve the actual problem it was designed for.
+
+## How I think about engineering
+
+My development philosophy is based on a few principles:
+
+- **Understand before building.** Study the actual problem, users, workflows and constraints before selecting technologies.
+- **Think in systems.** Understand how components, business rules, data and people affect one another.
+- **Prefer reliability over unnecessary complexity.** Clear architecture, consistent data, meaningful testing and controlled changes matter.
+- **Make decisions with evidence.** Use algorithms, statistics, metrics and experiments to evaluate solutions.
+- **Automate intelligently.** Use AI and automation when they provide measurable value, not simply because they are available.
+- **Build for real conditions.** Consider failures, duplicate actions, resource limitations, security and operational exceptions.
+
+## Beyond code: understanding the systems software serves
+
+The more I explore software engineering, the more I realise that technical knowledge alone is not enough to make good decisions.
+
+A technically correct system can still fail because its business model is unsustainable, its pricing is wrong, its operations are inefficient, its incentives are poorly designed or its users do not trust it.
+
+This is why my learning extends into several connected disciplines.
+
+**Thinking and decision-making**
+
+Critical thinking, logical reasoning, first-principles thinking, mental models, systems thinking, statistics, probability, risk and decision-making.
+
+**Business, finance and economics**
+
+Business models, accounting, profitability, cash flow, pricing, unit economics, capital allocation, market dynamics, economic development and financial independence.
+
+**Customers, markets and operations**
+
+Customer behaviour, market research, sales, marketing, competition, procurement, inventory, supply chains, process optimisation and operational management.
+
+**Products and entrepreneurship**
+
+Product discovery, problem validation, minimum viable products, product management, SaaS business models, experimentation, growth strategies and sustainable competitive advantages.
+
+**Psychology, people and leadership**
+
+Human behaviour, motivation, cognitive biases, trust, communication, negotiation, leadership, organisational behaviour and relationship building.
+
+**Industry and practical business knowledge**
+
+Understanding appliance repair operations, spare-parts distribution, technician management, supplier relationships, service quality and the economics of repair versus replacement.
+
+**Career, society and personal development**
+
+Professional positioning, international markets, workplace dynamics, world history, geopolitics, cultural awareness, personal finance, discipline and long-term thinking.
+
+These subjects are connected to one central idea:
+
+**Understand the environment in which a system operates before deciding how to improve it.**
+
+## Engineering focus
+
+My primary technical direction is Java backend development, supported by practical software engineering fundamentals.
+
+| Area | Focus |
+|---|---|
+| Core programming | Java, OOP, DSA and problem-solving |
+| Backend development | Spring Boot, Spring MVC, Spring Security and REST APIs |
+| Data management | PostgreSQL, MySQL, relational modelling and data consistency |
+| Architecture | System design, design principles and application architecture |
+| Reliability | Testing, exception handling, security and fault tolerance |
+| Infrastructure | Docker, cloud deployment and CI/CD |
+| Distributed technologies | Redis, Kafka and messaging fundamentals |
+| Intelligent systems | Machine learning fundamentals, MLOps and practical AI integration |
 
 ## Selected work
 
 ### 🔧 Wrenchy — Service & Spare-Parts Operations Platform
 
-A practical software project shaped by the workflows of a family-run home-appliance repair and spare-parts business. The system brings together service jobs, technician operations, parts and inventory, payment records, and notifications.
+A practical software project shaped by the workflows of a home-appliance repair and spare-parts business.
+
+Wrenchy aims to bring different operational activities into one system, including service bookings, technician operations, spare-parts management, inventory, payment records and notifications.
 
 [![Open Wrenchy](https://img.shields.io/badge/Live%20Website-wrenchy.in-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wrenchy.in/)
 [![View Source](https://img.shields.io/badge/Source%20Code-Taurus-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/24bet10066/Taurus)
 
-**What I focus on:** backend workflows, API and data design, job-state rules, inventory consistency, and making operational exceptions visible. Some capabilities are still being verified or developed, so I distinguish implemented behavior from roadmap ideas.
+**Engineering interests within this project:**
+
+- Booking workflows and lifecycle management.
+- Technician assignment and workload management.
+- API design and database relationships.
+- Inventory consistency and spare-parts tracking.
+- Payment records and business rules.
+- Notifications and operational visibility.
+- Identifying opportunities for data-driven automation.
+
+I treat this project as an opportunity to connect software architecture with actual business operations. Implemented capabilities and planned improvements are kept distinct.
 
 ### 📊 Hospital Resource Management Dashboard
 
-An interactive Power BI project exploring hospital resource allocation and reporting through data modeling, Power Query, DAX measures, and trend analysis.
+An interactive Power BI project exploring hospital resource allocation and reporting.
+
+The project involves data modelling, Power Query, DAX measures, KPI analysis and visual reporting.
 
 [![View Dashboard Project](https://img.shields.io/badge/View%20Project-Hospital%20Resource%20Management-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://github.com/24bet10066/Hospital-Resource-Management1)
 
-## 🧰 Tools I work with
+## Exploring AI and MLOps
 
-**Backend:**
+I am also developing an understanding of machine learning beyond model training.
 
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://dev.java/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)](https://spring.io/projects/spring-security)
-[![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge)](https://restfulapi.net/)
+My interests include:
 
-**Data, messaging, and delivery:**
+- Data preparation and feature engineering.
+- Model training and evaluation.
+- Baseline comparisons and performance metrics.
+- Reproducible ML pipelines.
+- Model deployment and monitoring.
+- Forecasting and data-driven business decisions.
 
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
-[![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)](https://kafka.apache.org/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+One application I am exploring is spare-parts demand forecasting for Wrenchy.
 
-**Also working with:**
+My approach is to compare predictive models against sensible statistical baselines and evaluate them using historical data before considering their use in actual business decisions.
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)](https://maven.apache.org/)
+**A model should earn its place through measurable results.**
 
-## 🤖 ML & MLOps: learning beyond the model
+## My approach to building systems
 
-I'm building foundations in the machine-learning lifecycle: preparing data, evaluating models, comparing metrics, and understanding reproducibility, deployment, and monitoring.
+I generally think through development in this sequence:
 
-One area I'm exploring is parts-demand forecasting for Wrenchy. The rule I want to follow is simple: **a model has to earn its place**. It should be evaluated on genuine historical data against a sensible baseline before anyone trusts its predictions. Until that evidence exists, it's learning work, not a proven business result.
+\`Understand the problem\`
+↓
+\`Study the business workflow\`
+↓
+\`Identify rules, constraints and data\`
+↓
+\`Design the backend architecture\`
+↓
+\`Implement and test\`
+↓
+\`Deploy and monitor\`
+↓
+\`Measure, learn and improve\`
 
-## My usual approach
+I'm particularly interested in the less visible engineering problems: inconsistent state, duplicate operations, poor resource allocation, missing audit history, unreliable integrations and failures that remain unnoticed until they affect the business.
 
-`Understand the workflow → define the rules and data → build the API → test failure cases → deploy → measure and improve`
+## What I'm working towards
 
-The bugs that interest me most are often the unglamorous ones: duplicate actions, inconsistent stock, unclear ownership, missing history, and failures nobody notices until the business pays for them.
+My immediate direction is to become a strong **Java Backend Engineer**, with the ability to design, develop, test and maintain dependable production-oriented applications.
+
+Over the longer term, I want to develop the judgment to understand entire business systems, recognise meaningful problems, evaluate opportunities and build technology that creates measurable value.
+
+I don't see business knowledge, engineering, mathematics, psychology and economics as separate interests. They are different ways of understanding the same world.
+
+**My long-term objective is simple: build systems that are technically sound, commercially useful, operationally reliable and genuinely valuable to the people who use them.**
 
 ---
 
 <div align="center">
 
-**Interested in backend engineering internships and entry-level opportunities.**
+**Open to Java Backend Engineering internships and entry-level opportunities.**
 
 [![Connect on LinkedIn](https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-gupta-40b532339/)
 
